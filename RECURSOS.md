@@ -6,9 +6,9 @@ kit foi feito (ver [LIMITES.md](LIMITES.md)). Confira no seu `--help` antes de u
 ## A notícia
 Em 19/11/2026 a Docker lançou a marca nova: "Meet the New Docker: Built to Run on Trust" (docker.com/blog). A pergunta do
 post é como usar o poder dos agentes de IA sem perder segurança, governança e controle. A resposta vem em três camadas:
-imagens confiáveis para o agente construir em cima, uma caixa para isolar o agente, e um ecossistema confiável (MCP e
-regras do time). Os dois produtos que o post manda experimentar são o **Docker Sandboxes** e o **Docker AI Governance**.
-A home nova diz: "Trust Docker for the agents you don't". O contêiner, a linha de comando e o registro continuam com suporte.
+cadeia de fornecimento confiável (as imagens), runtime confiável (a caixa que isola o agente) e ecossistema confiável
+(as ferramentas e as regras em volta). Os dois produtos que o post manda experimentar são o **Docker Sandboxes** e o **Docker AI Governance**.
+A home nova diz: "Trust Docker for the agents you don't". Segundo o post, o contêiner não vai a lugar nenhum.
 (Não existe "Docker 2.0": a Docker chama de "the new Docker".)
 
 ## 1. Docker Sandboxes — uma caixa só para o agente
@@ -23,7 +23,10 @@ curl -fsSL https://get.docker.com | sudo SBX=1 sh         # Linux (mexe no Docke
 cd ~/meu-projeto && sbx run claude                        # ou: sbx run codex
 sbx run --name loja claude && sbx rm loja                 # com nome; apagar
 ```
-- **Atenção:** a pasta onde você roda o `sbx run` entra na caixa em leitura e escrita. O `.env` que estiver nela, o agente lê.
+- **Atenção (docs.docker.com/ai/sandboxes/security):** no modo direto (o padrão do `sbx run`), a pasta entra em leitura e escrita: o agente edita e apaga arquivos dela de verdade, e lê o `.env`. No modo `--clone` (projeto no Git), a pasta fica só para leitura e o agente trabalha numa cópia dentro da caixa; o que ele fez some com a caixa se você não buscar ou enviar os commits antes.
+```bash
+sbx run --clone claude .                                  # cópia; a sua pasta fica só para leitura
+```
 
 ## 2. Rede em três níveis
 (docs.docker.com/ai/sandboxes, policy)
@@ -85,6 +88,6 @@ docker mcp gateway run --profile meu-projeto
 No app de IA: `"command": "docker", "args": ["mcp", "gateway", "run", "--profile", "meu-projeto"]`.
 
 ## Qual é para você
-- **Sozinho, com Claude Code ou Codex:** 1 + 2 + 3 (grátis no seu computador) e 6 no seu projeto. Tire o `.env` da pasta.
+- **Sozinho, com Claude Code ou Codex:** 1 (com `--clone`) + 2 + 3, grátis no seu computador, e 6 no seu projeto. Tire o `.env` da pasta.
 - **Agente que precisa ler a web:** 4 (kit do Firecrawl), sabendo que ainda é Early Access.
 - **Time ou empresa:** 5, para a mesma regra valer em todo mundo, e 7 para os servidores MCP aprovados.

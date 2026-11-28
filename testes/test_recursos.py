@@ -24,6 +24,12 @@ class Recursos(unittest.TestCase):
         self.assertIn("sbx run claude", j[1]["comandos"])
         self.assertEqual(j[5]["estado"], "ESPERA")
 
+    def test_git_sugere_clone(self):
+        _, j = rodar({".git/HEAD": "ref: refs/heads/main\n", "CLAUDE.md": ""}, "--json")
+        self.assertIn("sbx run --clone claude .", j[1]["comandos"])
+        _, j = rodar({"CLAUDE.md": ""}, "--json")
+        self.assertNotIn("--clone claude", j[1]["comandos"]); self.assertIn("pede Git", j[1]["comandos"])
+
     def test_acha_os_agentes(self):
         _, j = rodar({"CLAUDE.md": "", "AGENTS.md": ""}, "--json")
         self.assertIn("sbx run claude", j[1]["comandos"]); self.assertIn("sbx run codex", j[1]["comandos"])

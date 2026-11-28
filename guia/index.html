@@ -10,7 +10,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O novo Docker — os recursos para rodar o seu agente de IA numa caixa</title>
 <meta name="description" content="Kit grátis do INEMA. Em 19/11/2026 o Docker virou a casa dos agentes de IA: Sandboxes, rede em três níveis, chave fora da caixa, kits, AI Governance, Hardened Images e MCP Gateway. O que cada um faz, para quem e quanto custa.">
-<meta property="og:title" content="O novo Docker — o seu agente ganha uma caixa, e a chave fica de fora">
+<meta property="og:title" content="O novo Docker — seu agente tem caixa, e a chave fica fora">
 <meta property="og:description" content="Os sete recursos do novo Docker explicados sem jargão, e um pedido para a sua IA dizer quais valem para o seu projeto. Grátis no inema.club, direto na internet.">
 <meta property="og:image" content="https://inematds.github.io/novo-docker/guia/assets/banner.jpg">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/novo-docker/guia/">
@@ -402,7 +402,7 @@
       <span class="marcao"><span class="nomef">Novo Docker</span> <span class="esp">os recursos</span></span><span class="vh">: </span>
       <span class="manchete"><span class="l">O Docker mudou.</span> <span class="l">Seu agente tem caixa.</span> <span class="l"><em>E a chave fica fora.</em></span></span>
     </h1>
-    <p class="lead">Desde 19/11/2026 o Docker é a casa dos agentes de IA, como o Claude Code e o Codex. Eles trabalham sozinhos numa caixa só deles, sem apagar arquivo do seu computador nem ver a sua chave. Aqui estão os sete recursos novos, para quem é cada um e quanto custa.</p>
+    <p class="lead">Desde 19/11/2026 o Docker é a casa dos agentes de IA, como o Claude Code e o Codex. Eles trabalham sozinhos numa caixa só deles, longe do resto do seu computador e sem ver a sua chave. Aqui estão os sete recursos que a Docker pôs no centro, para quem é cada um e quanto custa.</p>
   </div>
   <figure class="f2"><img src="assets/banner.jpg" alt="O novo Docker: os recursos para o seu agente de IA" width="1400" height="788"></figure>
   <div class="h-bot">
@@ -426,7 +426,7 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">Em uma frase</p>
-  <p class="frase"><strong>Você quer deixar o agente de IA trabalhar sozinho, e o novo Docker foi feito para isso.</strong> Agente de IA é o programa, como o Claude Code ou o Codex, que lê arquivos e roda comandos por você. Em 19/11/2026 a Docker trocou de marca e pôs no topo produtos feitos para esses agentes. Este guia explica os sete, sem jargão:</p>
+  <p class="frase"><strong>Você quer deixar o agente de IA trabalhar sozinho, e o novo Docker foi feito para isso.</strong> Agente de IA é o programa, como o Claude Code ou o Codex, que lê arquivos e roda comandos por você. Em 19/11/2026 a Docker trocou de marca e pôs no centro os produtos feitos para esses agentes. Este guia explica os sete, sem jargão:</p>
   <ul class="tres-j">
     <li><b>Sandboxes</b>: uma caixa só para o agente;</li>
     <li><b>rede em três níveis</b>: você escolhe o que ele acessa;</li>
@@ -446,7 +446,7 @@
   <div class="publicos">
     <article class="pub"><img class="quem-img" src="assets/quem-sozinho.jpg" alt="Pessoa no notebook à noite, com uma pequena caixa de vidro ao lado onde um robô trabalha" loading="lazy" width="760" height="507">
       <h3>Você usa o Claude Code ou o Codex sozinho</h3>
-      <p>Quer deixar o agente trabalhando sem pedir licença a cada passo, sem medo de ele apagar arquivo do seu computador ou mexer na sua chave.</p>
+      <p>Quer deixar o agente trabalhando sem pedir licença a cada passo, sem medo de ele mexer no resto do seu computador ou na sua chave.</p>
       <p class="usa">Usa: <b>Sandboxes, rede, chave fora e imagens blindadas</b></p></article>
     <article class="pub"><img class="quem-img" src="assets/quem-time.jpg" alt="Gestora olha um painel com várias caixas de vidro iguais, cada uma com um robô e o mesmo cadeado" loading="lazy" width="760" height="507">
       <h3>Você cuida de um time</h3>
@@ -489,30 +489,30 @@
 <section id="jeitos"><div class="wrap">
   <p class="kicker">Os 7 recursos</p>
   <h2>Sete recursos que vieram com o novo Docker</h2>
-  <p class="sub">Os quatro primeiros são para quem usa agente sozinho. O quinto é para time. Os dois últimos já existiam e agora ficaram no centro.</p>
+  <p class="sub">Os quatro primeiros são para quem usa agente sozinho. O quinto é para time. Os dois últimos já existiam há mais tempo e agora fazem parte da mesma promessa.</p>
   <div class="jeitos-l">
 
     <article class="jeito-l">
       <div class="jl-diag">
 <div class="diag" data-diag>
 <div class="ctl"><span data-rot>Recurso 1</span><button type="button" data-btn>Pausar</button></div>
-<svg viewBox="0 0 360 330" role="img" aria-label="Diagrama do recurso 1: você roda um comando na pasta, o agente sobe numa máquina só dele, e apagar a caixa apaga tudo o que ele fez">
+<svg viewBox="0 0 360 330" role="img" aria-label="Diagrama do recurso 1: você roda um comando na pasta, o agente sobe numa máquina só dele e não alcança o resto do computador">
 <line class="lnk" x1="30" y1="76" x2="30" y2="264"/>
 <text class="lb" x="46" y="106">na pasta do seu projeto</text>
-<text class="lb" x="46" y="214">o que ele faz fica lá dentro</text>
-<g class="nd" data-dwell="900" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · Você roda um comando</text><text class="s" x="16" y="43">sbx run claude (ou codex)</text></g>
+<text class="lb" x="46" y="214">com --clone, mexe numa cópia</text>
+<g class="nd" data-dwell="900" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · Você roda um comando</text><text class="s" x="16" y="43">sbx run --clone claude .</text></g>
 <g class="nd wait" data-dwell="3200" data-checks="sistema próprio|Docker próprio|arquivos próprios|rede própria" data-pref="a caixa tem:" transform="translate(30,128)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">2 · O agente sobe na caixa</text><text class="s" x="16" y="43">uma máquina virtual só dele</text></g>
-<g class="nd" data-dwell="1500" transform="translate(30,236)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · Apagou a caixa, sumiu</text><text class="s" x="16" y="43">o seu computador fica intacto</text></g>
+<g class="nd" data-dwell="1500" transform="translate(30,236)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · O resto fica de fora</text><text class="s" x="16" y="43">o agente não alcança o resto</text></g>
 <text class="ping" x="180" y="318" text-anchor="middle" data-ping></text>
 <circle class="ring" r="20"/><circle class="tok" r="9"/>
 </svg>
 </div>
       </div>
       <div class="jl-txt">
-      <p class="num">Recurso 1 · novo</p>
+      <p class="num">Recurso 1 · no topo desde 19/11</p>
       <h3>Docker Sandboxes: uma caixa só para o agente</h3>
       <p class="bom">Para soltar o agente sem medo de ele mexer no resto do computador.</p>
-      <p>Cada agente roda numa máquina virtual pequena (uma microVM), com sistema, Docker, arquivos e rede só dele. O que ele instala, baixa ou sobe fica lá dentro. Vem com um programa próprio, o sbx, que não precisa do Docker Desktop e roda em Mac, Windows e Linux. Funciona com Claude Code, Codex, Gemini, Cursor, Copilot, Kiro e outros.</p>
+      <p>Cada agente roda numa máquina virtual pequena (uma microVM), com sistema, Docker, arquivos e rede só dele. O que ele instala, baixa ou sobe fica lá dentro. A pasta do projeto entra junto: no jeito padrão, para ler e escrever, e o que ele mudar ali muda de verdade. Com a opção --clone (projeto no Git), ele trabalha numa cópia e a sua pasta fica só para leitura. Vem com um programa próprio, o sbx, que não precisa do Docker Desktop e roda em Mac, Windows e Linux. Funciona com Claude Code, Codex, Gemini, Cursor, Copilot, Kiro e outros.</p>
       <p class="analogia"><b>Como no dia a dia:</b> você dá ao pintor um quarto de hóspedes só para ele trabalhar. O que ele sujar fica ali, e você fecha a porta quando ele termina.</p>
       <ul class="chips"><li>grátis no seu computador</li><li>na nuvem: US$ 0,07 a 1,12 por hora</li><li><a href="https://docs.docker.com/ai/sandboxes/" target="_blank" rel="noopener">documentação</a></li></ul>
       </div>
@@ -535,7 +535,7 @@
 </div>
       </div>
       <div class="jl-txt">
-      <p class="num">Recurso 2 · novo</p>
+      <p class="num">Recurso 2 · vem com o Sandboxes</p>
       <h3>A rede em três níveis</h3>
       <p class="bom">Para o agente não mandar nada para um site que você não aprovou.</p>
       <p>A caixa tem três posições. Aberta libera tudo. Equilibrada bloqueia por padrão e libera só o básico: os serviços de IA, os pacotes de programação, o GitHub e a nuvem. Fechada não libera nada. Você começa na equilibrada e libera um endereço por vez, só quando o agente precisar.</p>
@@ -561,7 +561,7 @@
 </div>
       </div>
       <div class="jl-txt">
-      <p class="num">Recurso 3 · novo</p>
+      <p class="num">Recurso 3 · vem com o Sandboxes</p>
       <h3>A chave fica fora da caixa</h3>
       <p class="bom">Para o agente usar o serviço pago sem nunca ver a sua chave.</p>
       <p>Você guarda a chave no seu computador, e um intermediário do lado de fora (o proxy) coloca a chave em cada pedido. Dentro da caixa, o agente só vê uma etiqueta no lugar dela. Serve para a OpenAI, a Anthropic, o GitHub, o Google e outros. Se você usa o Claude Code ou o Codex pela assinatura, entra pelo login normal, e o acesso também fica do lado de fora.</p>
@@ -587,7 +587,7 @@
 </div>
       </div>
       <div class="jl-txt">
-      <p class="num">Recurso 4 · novo, em teste</p>
+      <p class="num">Recurso 4 · em teste</p>
       <h3>Kits: um poder novo sem abrir a caixa</h3>
       <p class="bom">Para dar ao agente uma habilidade sem afrouxar a segurança.</p>
       <p>Na rede equilibrada, o agente não lê sites comuns. O jeito antigo era liberar a internet toda. O kit traz, numa peça só, a instalação, a chave pelo cofre, a regra de rede e as instruções para o agente. O exemplo oficial é o kit do Firecrawl: o agente pesquisa e lê páginas da web por um único endereço liberado.</p>
@@ -613,7 +613,7 @@
 </div>
       </div>
       <div class="jl-txt">
-      <p class="num">Recurso 5 · novo, para time</p>
+      <p class="num">Recurso 5 · no topo desde 19/11, para time</p>
       <h3>AI Governance: a regra do time vale em toda máquina</h3>
       <p class="bom">Para a empresa ter a mesma regra em todo agente, de toda pessoa.</p>
       <p>A empresa define uma vez quais sites o agente pode acessar, quais pastas ele lê ou escreve e quais ferramentas (servidores MCP) estão aprovadas. O resto fica bloqueado. A regra chega pelo login que o time já usa, sem configurar máquina por máquina, e cada decisão fica registrada: quem, quando e qual regra. A frase da Docker: "Contain your agents, not your ambition" (prenda os agentes, não a sua ambição).</p>
@@ -678,13 +678,13 @@
 
   <div class="tabela-wrap">
   <table class="tabela">
-    <thead><tr><th>Recurso</th><th>O que faz por você</th><th>Novo?</th><th>Para quem</th><th>Custo</th></tr></thead>
+    <thead><tr><th>Recurso</th><th>O que faz por você</th><th>No menu</th><th>Para quem</th><th>Custo</th></tr></thead>
     <tbody>
-      <tr><td>Sandboxes</td><td>o agente numa máquina só dele</td><td>novo</td><td>quem usa agente</td><td>grátis no seu computador</td></tr>
-      <tr><td>Rede em 3 níveis</td><td>você escolhe o que ele acessa</td><td>novo</td><td>quem usa agente</td><td>grátis</td></tr>
-      <tr><td>Chave fora</td><td>usa a chave sem ver a chave</td><td>novo</td><td>quem tem chave paga</td><td>grátis</td></tr>
-      <tr><td>Kits</td><td>um poder novo, um endereço</td><td>novo, em teste</td><td>quem quer mais do agente</td><td>—</td></tr>
-      <tr><td>AI Governance</td><td>a mesma regra em toda máquina</td><td>novo</td><td>time e empresa</td><td>sob consulta</td></tr>
+      <tr><td>Sandboxes</td><td>o agente numa máquina só dele</td><td>no topo (NEW)</td><td>quem usa agente</td><td>grátis no seu computador</td></tr>
+      <tr><td>Rede em 3 níveis</td><td>você escolhe o que ele acessa</td><td>com o Sandboxes</td><td>quem usa agente</td><td>grátis</td></tr>
+      <tr><td>Chave fora</td><td>usa a chave sem ver a chave</td><td>com o Sandboxes</td><td>quem tem chave paga</td><td>grátis</td></tr>
+      <tr><td>Kits</td><td>um poder novo, um endereço</td><td>em teste</td><td>quem quer mais do agente</td><td>—</td></tr>
+      <tr><td>AI Governance</td><td>a mesma regra em toda máquina</td><td>no topo (NEW)</td><td>time e empresa</td><td>sob consulta</td></tr>
       <tr><td>Hardened Images</td><td>base segura para o projeto</td><td>agora no centro</td><td>todo projeto com imagem</td><td>Community grátis</td></tr>
       <tr><td>MCP Gateway</td><td>ferramentas isoladas e registradas</td><td>versão empresa nova</td><td>quem usa MCP</td><td>aberto grátis</td></tr>
     </tbody>
@@ -699,12 +699,12 @@
 
   <div class="questao" id="novo">
   <h3 class="q-tit"><span>1</span>O que é novo de verdade, e o que já existia?</h3>
-  <p class="sub">Novos, no topo do menu desde 19/11/2026: o Docker Sandboxes (com a rede, a chave fora e os kits) e o AI Governance. As Hardened Images e o MCP Gateway já existiam e agora fazem parte da mesma promessa.</p>
+  <p class="sub">Novo em 19/11/2026 é a marca e o lugar no menu: o Docker Sandboxes (com a rede, a chave fora e os kits) e o AI Governance aparecem no topo, marcados NEW. O Sandboxes e os kits já vinham sendo lançados nas semanas antes (o kit do Firecrawl é de 16/11). As Hardened Images e o MCP Gateway existem há mais tempo e agora fazem parte da mesma promessa.</p>
   <figure class="largo m"><img src="assets/q-novo.jpg" alt="Prateleira com duas caixas novas brilhando em cima e caixas conhecidas embaixo" loading="lazy" width="760" height="507"></figure>
   <div class="duas">
     <div class="bloco">
       <h3>O que a Docker anunciou</h3>
-      <p>O post <a href="https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/" target="_blank" rel="noopener">"Meet the New Docker: Built to Run on Trust"</a> pergunta como usar o poder dos agentes sem perder segurança e controle. A resposta vem em três camadas: imagens confiáveis para construir, uma caixa para isolar o agente e regras para o time. A página principal diz: "Trust Docker for the agents you don't" (confie no Docker para os agentes em que você não confia).</p>
+      <p>O post <a href="https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/" target="_blank" rel="noopener">"Meet the New Docker: Built to Run on Trust"</a> pergunta como usar o poder dos agentes sem perder segurança e controle. A resposta vem em três camadas: uma cadeia de fornecimento confiável (as imagens de onde o agente constrói), um lugar confiável para rodar (a caixa que isola o agente) e um ecossistema confiável (as ferramentas e as regras em volta). A página principal diz: "Trust Docker for the agents you don't" (confie no Docker para os agentes em que você não confia).</p>
     </div>
     <div class="bloco">
       <h3>Não existe "Docker 2.0"</h3>
@@ -717,19 +717,19 @@
 
   <div class="questao" id="igual">
   <h3 class="q-tit"><span>2</span>O Docker que eu já uso vai mudar?</h3>
-  <p class="sub">Não. Segundo a Docker, o contêiner, a linha de comando, o registro e as ferramentas de sempre continuam com suporte e investimento. O Hub e o Docker Desktop só desceram no menu.</p>
+  <p class="sub">Não. Segundo o post da Docker, o contêiner não vai a lugar nenhum: o que você já usa continua. O Hub e o Docker Desktop só desceram no menu.</p>
   <figure class="largo m"><img src="assets/q-igual.jpg" alt="Porto à noite com contêineres organizados e, ao lado, uma caixa de vidro nova com um robô dentro" loading="lazy" width="760" height="507"></figure>
   <p class="analogia"><b>Como no dia a dia:</b> o porto ganhou um galpão novo. Os contêineres continuam saindo do mesmo jeito.</p>
   </div>
 
   <div class="questao" id="pasta">
-  <h3 class="q-tit"><span>3</span>Com a caixa, o agente não vê mais nada meu?</h3>
-  <p class="sub">Ele não vê o resto do computador. Mas a pasta onde você abre a caixa entra junto, para ler e escrever. Se houver nela um arquivo com as suas senhas (o .env), o agente lê.</p>
+  <h3 class="q-tit"><span>3</span>Com a caixa, o agente não mexe em mais nada meu?</h3>
+  <p class="sub">No resto do computador, não. Mas a pasta onde você abre a caixa entra junto. No jeito padrão, ela entra para ler e escrever: o que o agente mudar ou apagar ali muda de verdade. E se houver nela um arquivo com as suas senhas (o .env), o agente lê.</p>
   <figure class="largo m"><img src="assets/q-pasta.jpg" alt="Robô trabalha dentro de uma caixa de vidro trancada, com uma pasta aberta ao alcance dele sobre a mesa" loading="lazy" width="760" height="507"></figure>
   <div class="duas">
     <div class="bloco">
       <h3>O que fazer</h3>
-      <p>Tire o arquivo de senhas da pasta e guarde as chaves fora da caixa (o recurso 3). O programa deste kit marca isso como URGENTE quando acha um arquivo assim.</p>
+      <p>Se o projeto está no Git, abra a caixa com a opção --clone: o agente trabalha numa cópia e a sua pasta fica só para leitura. Tire o arquivo de senhas da pasta e guarde as chaves fora da caixa (o recurso 3). O programa deste kit sugere o --clone e marca o arquivo de senhas como URGENTE.</p>
     </div>
     <div class="bloco">
       <h3>Quer conferir por dentro?</h3>
@@ -802,9 +802,9 @@
   <p class="kicker">Medido</p>
   <h2>O que foi conferido, e o que não foi</h2>
   <div class="numeros">
-    <div class="numero"><b>10</b><span>páginas oficiais da Docker lidas em 28/11/2026: o post de 19/11, Sandboxes, credenciais, kits, AI Governance, Hardened Images (2), MCP Gateway (2) e o post de 25/11 sobre regras para agentes.</span></div>
-    <div class="numero"><b>10 de 10</b><span>testes automáticos do programa do kit passando em 28/11/2026, sem internet, incluindo "nunca mostra o valor de uma senha".</span></div>
-    <div class="numero"><b>5 de 7</b><span>recursos marcados para usar no projeto de exemplo (uma loja com Node, Postgres, servidor MCP e um arquivo de senhas de mentira).</span></div>
+    <div class="numero"><b>12</b><span>páginas oficiais da Docker lidas em 28/11/2026: o post de 19/11, Sandboxes (3: produto, segurança e uso), credenciais, kits, AI Governance, Hardened Images (2), MCP Gateway (2) e o post de 25/11 sobre regras para agentes.</span></div>
+    <div class="numero"><b>11 de 11</b><span>testes automáticos do programa do kit passando em 28/11/2026, sem internet, incluindo "nunca mostra o valor de uma senha".</span></div>
+    <div class="numero"><b>4 + 1</b><span>no projeto de exemplo (uma loja com Node, Postgres, servidor MCP e um arquivo de senhas de mentira): 4 recursos para usar e 1 urgente, o arquivo de senhas na pasta.</span></div>
     <div class="numero"><b>0</b><span>recursos da Docker rodados na máquina onde o kit foi feito. Os comandos vêm da documentação.</span></div>
   </div>
   <div class="duas">
@@ -812,7 +812,7 @@
       <h3>O programa no projeto de exemplo</h3>
       <p class="mut">Saída real de 28/11/2026, resumida.</p>
       <ul class="res">
-        <li><span class="est fe">✓ Use</span><span>Sandboxes: achou o Claude Code no projeto</span></li>
+        <li><span class="est fe">✓ Use</span><span>Sandboxes: achou o Claude Code; avisa que sem Git não dá o --clone</span></li>
         <li><span class="est fe">✓ Use</span><span>Rede: equilibrada, com o endereço dos pacotes do Node</span></li>
         <li><span class="est ab">! Urgente</span><span>Chave fora: há um arquivo de senhas na pasta</span></li>
         <li><span class="est at">Opcional</span><span>Kits: só se o agente precisar ler sites</span></li>
@@ -842,7 +842,7 @@
     <details><summary>Custa alguma coisa?</summary><p>O kit é grátis. A caixa do agente no seu computador e as imagens blindadas Community também, segundo a Docker. Pagos: a caixa na nuvem da Docker (US$ 0,07 a 1,12 por hora), os planos maiores das imagens e o AI Governance (sob consulta).</p></details>
     <details><summary>Preciso do Docker Desktop?</summary><p>Para a caixa do agente (Sandboxes), não: ela tem o programa próprio, o sbx. Para o MCP Gateway pelo jeito mais simples, sim, com o MCP Toolkit ligado.</p></details>
     <details><summary>Funciona no Windows?</summary><p>A caixa do agente, sim: a Docker tem instalador para Windows. O programa deste kit roda dentro do WSL (o Linux que roda no Windows).</p></details>
-    <details><summary>E o Docker que eu já uso?</summary><p>Continua igual. Contêiner, linha de comando e registro seguem com suporte; os recursos novos se somam a eles.</p></details>
+    <details><summary>E o Docker que eu já uso?</summary><p>Continua. Segundo a Docker, o contêiner não vai a lugar nenhum; os recursos para agentes se somam a ele.</p></details>
     <details><summary>Este kit é da Docker?</summary><p>Não. É um kit independente e gratuito do INEMA. Os fatos sobre o Docker vêm da documentação e do site oficiais, lidos em 28/11/2026.</p></details>
   </div>
 </div></div></section>

@@ -5,7 +5,8 @@ O NOVO DOCKER NO SEU PROJETO — exemplos/projeto-demo
      por quê: achei: claude
      $ cd exemplos/projeto-demo
      $ sbx run claude
-     $ sbx rm <nome>   # apagou a caixa, sumiu o que o agente fez lá dentro
+     → a pasta não é Git, então entra em leitura e escrita (o --clone pede Git): o agente muda e apaga arquivos dela de verdade; faça uma cópia ou um git init antes
+     $ sbx rm <nome>   # apaga a caixa e o que ficou SÓ nela (instalações, cópia do --clone); o que ele mudou na pasta direta fica
 
 2. [use]      Rede em três níveis
      por quê: pacotes do projeto: registry.npmjs.org (a equilibrada já libera pacotes; na fechada, libere um por vez)
@@ -18,7 +19,7 @@ O NOVO DOCKER NO SEU PROJETO — exemplos/projeto-demo
      $ sbx secret set anthropic
      $ sbx secret set github
      $ printf '%s' "$PAGAMENTO_SECRET" | sbx secret set-custom --host <api.do.servico> --env PAGAMENTO_SECRET --value-stdin   # experimental
-     → tire da pasta: .env   # a pasta do projeto entra na caixa em leitura e escrita: o agente lê o .env
+     → tire da pasta: .env   # a pasta do projeto entra na caixa (mesmo no --clone, só para leitura): o agente lê o .env
 
 4. [opcional] Kits (Early Access)
      por quê: se o agente precisa ler sites: o kit do Firecrawl libera um único endereço em vez da internet toda; formato pode mudar

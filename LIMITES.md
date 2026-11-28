@@ -12,4 +12,5 @@
   você preenche.
 - **Kits e `docker mcp`** estão em Early Access e beta: comando e formato podem mudar.
 - **Preços** são os da página oficial em 28/11/2026. AI Governance não tem preço público.
+- **A caixa não protege a pasta entregue.** No modo direto do `sbx run`, o agente muda e apaga arquivos da pasta do projeto; o kit sugere `--clone` quando a pasta é Git.
 - Kit independente do INEMA, sem ligação com a Docker.

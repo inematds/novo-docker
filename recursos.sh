@@ -42,13 +42,17 @@ agentes=()
 [ -e "$PASTA/AGENTS.md" ] || [ -d "$PASTA/.codex" ] && agentes+=(codex)
 [ -e "$PASTA/GEMINI.md" ] || [ -d "$PASTA/.gemini" ] && agentes+=(gemini)
 [ -d "$PASTA/.cursor" ] && agentes+=(cursor)
-if [ ${#agentes[@]} -eq 0 ]; then
-  add 1 "Sandboxes (a caixa do agente)" USE "nenhum agente configurado na pasta; vale para qualquer um" \
-    "cd $PASTA;;sbx run claude   # ou: sbx run codex"
+[ ${#agentes[@]} -eq 0 ] && { agentes=(claude); quem="nenhum agente configurado na pasta; vale para qualquer um (claude, codex…)"; } || quem="achei: ${agentes[*]}"
+cmds="cd $PASTA"
+if [ -d "$PASTA/.git" ] || [ -f "$PASTA/.git" ]; then
+  for a in "${agentes[@]}"; do cmds+=";;sbx run --clone $a .   # o agente edita uma cópia; a sua pasta fica só para leitura"; done
+  cmds+=";;nota: sem --clone, a pasta entra em leitura e escrita: o agente muda e apaga arquivos dela de verdade"
 else
-  cmds="cd $PASTA"; for a in "${agentes[@]}"; do cmds+=";;sbx run $a"; done
-  add 1 "Sandboxes (a caixa do agente)" USE "achei: ${agentes[*]}" "$cmds;;sbx rm <nome>   # apagou a caixa, sumiu o que o agente fez lá dentro"
+  for a in "${agentes[@]}"; do cmds+=";;sbx run $a"; done
+  cmds+=";;nota: a pasta não é Git, então entra em leitura e escrita (o --clone pede Git): o agente muda e apaga arquivos dela de verdade; faça uma cópia ou um git init antes"
 fi
+cmds+=";;sbx rm <nome>   # apaga a caixa e o que ficou SÓ nela (instalações, cópia do --clone); o que ele mudou na pasta direta fica"
+add 1 "Sandboxes (a caixa do agente)" USE "$quem" "$cmds"
 
 # ---------- 2. Rede ----------
 hosts=()
@@ -92,7 +96,7 @@ else
   cmds=""
   for s in "${servicos[@]}"; do cmds+="sbx secret set $s;;"; done
   for n in "${custom[@]}"; do cmds+="printf '%s' \"\$$n\" | sbx secret set-custom --host <api.do.servico> --env $n --value-stdin   # experimental;;"; done
-  cmds+="nota: tire da pasta: ${envs[*]}   # a pasta do projeto entra na caixa em leitura e escrita: o agente lê o .env"
+  cmds+="nota: tire da pasta: ${envs[*]}   # a pasta do projeto entra na caixa (mesmo no --clone, só para leitura): o agente lê o .env"
   add 3 "Chave fora da caixa" URGENTE ".env na pasta (${envs[*]}): o agente lê o que estiver ali" "$cmds"
 fi
 

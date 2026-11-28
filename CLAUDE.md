@@ -10,7 +10,7 @@ Leia README.md, RECURSOS.md e LIMITES.md antes de mexer.
 
 ## O processo, do início ao fim
 1. 🧠 Ler as páginas oficiais e atualizar RECURSOS.md (data da leitura).
-2. ⚙️ `python3 -m pytest -q testes` → 10 testes OK.
+2. ⚙️ `python3 -m pytest -q testes` → 11 testes OK.
 3. ⚙️ `./recursos.sh exemplos/projeto-demo` → `exemplos/saida-projeto-demo.txt`.
 4. 🧠 Guia PT/EN/ES em `guia/` (skill projetos-landing-guia), revisor independente, push.
 5. 🧠 Portal (skill atualiza-portal) e tópico no INEMA.DEV.
