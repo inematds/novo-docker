@@ -20,7 +20,7 @@ Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.g
 
 Abra o Claude Code ou o Codex na pasta do seu projeto e cole:
 
-> Leia o repositório https://github.com/inematds/novo-docker (o README, o RECURSOS.md e o LIMITES.md). Depois rode o `recursos.sh` nesta pasta e me explique, em linguagem simples, quais recursos do novo Docker valem para mim: o que cada um faz, quanto custa, e a ordem em que eu deveria ligar. Confira cada comando na documentação oficial da Docker antes de me sugerir. Nunca abra nem mostre o conteúdo de um `.env` ou de uma chave. Não instale, não mude e não apague nada antes do meu sim.
+> Baixe o kit https://github.com/inematds/novo-docker numa pasta temporária, fora deste projeto, e leia o README, o RECURSOS.md e o LIMITES.md. Depois rode `bash <pasta-do-kit>/recursos.sh .` aqui no meu projeto e me explique, em linguagem simples, quais recursos do novo Docker valem para mim: o que cada um faz, quanto custa, e a ordem em que eu deveria ligar. Confira cada comando na documentação oficial da Docker antes de me sugerir. Nunca abra nem mostre o conteúdo de um `.env` ou de uma chave. Não instale, não mude e não apague nada antes do meu sim.
 
 Mais pedidos prontos em [`prompts/PROMPTS.md`](prompts/PROMPTS.md).
 

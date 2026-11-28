@@ -1,8 +1,8 @@
 # Pedidos prontos (cole no seu agente)
 
 ## 1. Quais recursos do novo Docker valem para mim
-> Leia o repositório https://github.com/inematds/novo-docker (README, RECURSOS.md, LIMITES.md). Rode o `recursos.sh` nesta
-> pasta e me explique, em linguagem simples, o que cada recurso marcado [use] ou [URGENTE] faz por mim, quanto custa e em
+> Baixe o kit https://github.com/inematds/novo-docker numa pasta temporária, fora deste projeto, e leia README, RECURSOS.md e
+> LIMITES.md. Rode `bash <pasta-do-kit>/recursos.sh .` aqui no meu projeto e me explique, em linguagem simples, o que cada recurso marcado [use] ou [URGENTE] faz por mim, quanto custa e em
 > que ordem ligar. Nunca abra nem mostre o conteúdo de um `.env`. Não instale nem mude nada antes do meu sim.
 
 ## 2. Pôr o meu agente na caixa (Docker Sandboxes)

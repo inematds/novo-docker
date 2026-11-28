@@ -20,7 +20,7 @@ Full guide (landing page + step by step, nothing technical): **https://inematds.
 
 Open Claude Code or Codex in your project folder and paste:
 
-> Read the repository https://github.com/inematds/novo-docker (the README, RECURSOS.md and LIMITES.md). Then run `recursos.sh` in this folder and explain to me, in plain language, which features of the new Docker apply to me: what each one does, how much it costs, and the order in which I should turn them on. Check every command against Docker's official documentation before suggesting it to me. Never open or show the contents of a `.env` or a key. Do not install, change or delete anything before I say yes.
+> Download the kit https://github.com/inematds/novo-docker into a temporary folder, outside this project, and read the README, RECURSOS.md and LIMITES.md. Then run `bash <kit-folder>/recursos.sh .` here in my project and explain to me, in plain language, which features of the new Docker apply to me: what each one does, how much it costs, and the order in which I should turn them on. Check every command against Docker's official documentation before suggesting it to me. Never open or show the contents of a `.env` or a key. Do not install, change or delete anything before I say yes.
 
 More ready-made requests in [`prompts/PROMPTS.md`](prompts/PROMPTS.md) (in Portuguese).
 
