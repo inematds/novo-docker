@@ -1,0 +1,44 @@
+O NOVO DOCKER NO SEU PROJETO — exemplos/projeto-demo
+(comandos da documentação oficial da Docker, lida em 28/11/2026; confira no seu)
+
+1. [use]      Sandboxes (a caixa do agente)
+     por quê: achei: claude
+     $ cd exemplos/projeto-demo
+     $ sbx run claude
+     $ sbx rm <nome>   # apagou a caixa, sumiu o que o agente fez lá dentro
+
+2. [use]      Rede em três níveis
+     por quê: pacotes do projeto: registry.npmjs.org (a equilibrada já libera pacotes; na fechada, libere um por vez)
+     $ sbx policy init balanced   # equilibrada: só o básico (APIs de IA, pacotes, GitHub, nuvem)
+     $ sbx policy allow network registry.npmjs.org   # só se usar deny-all
+     $ sbx policy ls
+
+3. [URGENTE]  Chave fora da caixa
+     por quê: .env na pasta (.env): o agente lê o que estiver ali
+     $ sbx secret set anthropic
+     $ sbx secret set github
+     $ printf '%s' "$PAGAMENTO_SECRET" | sbx secret set-custom --host <api.do.servico> --env PAGAMENTO_SECRET --value-stdin   # experimental
+     → tire da pasta: .env   # a pasta do projeto entra na caixa em leitura e escrita: o agente lê o .env
+
+4. [opcional] Kits (Early Access)
+     por quê: se o agente precisa ler sites: o kit do Firecrawl libera um único endereço em vez da internet toda; formato pode mudar
+     $ git clone https://github.com/firecrawl/firecrawl-docker-sandbox.git
+     $ sbx run docker/sbx-kit-shell:1.0.0 --kit ./firecrawl-docker-sandbox/firecrawl .
+
+5. [espera]   AI Governance (time)
+     por quê: é para empresa; sozinho, os itens 1 a 3 já fazem o papel (use --time se tiver time)
+
+6. [use]      Hardened Images (imagens blindadas)
+     por quê: imagens oficiais no projeto: postgres:16 node:20-slim (versão Community grátis, Apache 2.0)
+     $ docker login dhi.io   # com a sua conta Docker (grátis)
+     → troque postgres:16  ->  dhi.io/postgres:<tag do catálogo>
+     → troque node:20-slim  ->  dhi.io/node:<tag do catálogo>
+     → catálogo: https://hub.docker.com/hardened-images/catalog   # imagem mínima: pode faltar shell ou ferramenta; teste antes
+
+7. [use]      MCP Gateway (servidores MCP numa caixa)
+     por quê: servidores MCP configurados em: .mcp.json
+     $ docker mcp profile create --name projeto-demo   # Docker Desktop 4.62+ com o MCP Toolkit
+     $ docker mcp profile server add projeto-demo --server catalog://mcp/docker-mcp-catalog/<servidor>
+     → no app: "command": "docker", "args": ["mcp", "gateway", "run", "--profile", "projeto-demo"]
+
+Confira a sua caixa antes de soltar o agente: https://github.com/inematds/docker-do-agente (fronteira.sh)
